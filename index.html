@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Fluency Week 10 Worksheet: Where AI Is Going</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500..800&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#16345F;--blue:#1F4E8C;--gold:#D4A017;--gold-dk:#8A6A12;--paper:#FAFAF7;--mist:#EEF2F7;--pale:#B9C6DA;--ink:#1B2433;--body:#44506A}
+*{box-sizing:border-box}
+body{margin:0;background:#E9EDF3;font-family:'Libre Franklin',Arial,sans-serif;color:var(--ink);font-size:16px;line-height:1.5}
+.page{max-width:900px;margin:24px auto;background:#fff;box-shadow:0 2px 12px rgba(22,52,95,.12)}
+header{display:flex;align-items:stretch}
+header .logo{width:200px;display:flex;align-items:center;justify-content:center;padding:18px;background:#fff}
+header .logo img{width:150px;height:auto}
+header .band{flex:1;background:var(--navy);color:#fff;padding:26px 32px;border-bottom:6px solid var(--gold)}
+.kicker{font-family:'Montserrat',Verdana,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+header h1{font-family:'Montserrat',Verdana,sans-serif;font-weight:800;font-size:34px;margin:6px 0 4px;line-height:1.1}
+header p{margin:0;color:#C9D4E6}
+.info{display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--pale)}
+.info label{display:flex;flex-direction:column;padding:12px 18px;border-right:1px solid var(--pale);font-family:'Montserrat',Verdana,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--navy);text-transform:uppercase;background:var(--mist)}
+.info label:last-child{border-right:none}
+.info input{margin-top:4px;font-family:'Libre Franklin',Arial,sans-serif;font-size:15px;text-transform:none;letter-spacing:0;font-weight:400}
+main{padding:8px 32px 32px}
+h2{font-family:'Montserrat',Verdana,sans-serif;font-weight:800;color:var(--navy);font-size:20px;text-transform:uppercase;margin:34px 0 4px;padding-bottom:6px;border-bottom:3px solid var(--gold);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h2 .num{background:var(--navy);color:#fff;font-size:13px;padding:3px 10px;letter-spacing:.08em}
+h2 .mode{margin-left:auto;background:var(--gold);color:var(--navy);font-size:11px;padding:3px 10px;letter-spacing:.08em}
+h3{font-family:'Montserrat',Verdana,sans-serif;font-weight:700;color:var(--navy);font-size:16px;margin:18px 0 6px}
+.instr{color:var(--body);font-style:italic;margin:8px 0 12px}
+input[type=text],textarea,select{width:100%;font-family:inherit;font-size:15px;color:var(--ink);border:1px solid var(--pale);background:#FDFDFB;padding:7px 9px;border-radius:0}
+textarea{min-height:64px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--gold);outline-offset:0}
+table{width:100%;border-collapse:collapse;margin:8px 0}
+th{background:var(--navy);color:#fff;font-family:'Montserrat',Verdana,sans-serif;font-size:13px;text-align:left;padding:8px 10px}
+td{border-bottom:1px solid var(--pale);padding:8px 10px;vertical-align:top}
+td.n{font-family:'Montserrat',Verdana,sans-serif;font-weight:800;color:var(--gold-dk);width:34px}
+.box{background:var(--mist);border-left:5px solid var(--gold);padding:14px 18px;margin:12px 0}
+.box p{margin:4px 0}
+.lang{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:10px 0}
+.lang div{padding:10px 12px;font-size:14px}
+.lang b.h{display:block;font-family:'Montserrat',Verdana,sans-serif;font-size:13px;margin-bottom:2px}
+.l1{background:var(--navy);color:#fff}.l1 b.h{color:var(--gold)}
+.l2{background:var(--blue);color:#fff}
+.l3{background:var(--pale)}.l4{background:var(--mist)}
+.gloss{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;font-size:14px}
+.gloss p{margin:0}
+.gloss b{color:var(--navy)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:10px 0}
+.card{background:var(--mist);border-top:5px solid var(--gold);padding:12px 14px;font-size:14px}
+.card h4{font-family:'Montserrat',Verdana,sans-serif;margin:0 0 6px;color:var(--navy);font-size:14px}
+.card ul{margin:0;padding-left:18px}
+.card li{margin:3px 0}
+.roles{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:10px 0}
+.role{border:2px solid var(--navy);padding:10px;font-size:13px}
+.role h4{font-family:'Montserrat',Verdana,sans-serif;font-size:13px;margin:0 0 4px;color:var(--navy)}
+.headline{background:var(--mist);padding:10px 14px;margin:14px 0 6px;font-family:'Montserrat',Verdana,sans-serif;font-weight:700;color:var(--navy)}
+.headline span{color:var(--gold-dk);margin-right:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.small{font-size:13px;color:var(--body)}
+.final{background:var(--gold);color:var(--navy);font-family:'Montserrat',Verdana,sans-serif;font-weight:800;padding:14px 18px;margin-top:28px;letter-spacing:.04em}
+.toolbar{display:flex;gap:10px;justify-content:flex-end;padding:10px 32px;background:var(--mist)}
+.toolbar button{font-family:'Montserrat',Verdana,sans-serif;font-weight:700;font-size:13px;border:none;padding:8px 14px;cursor:pointer;background:var(--navy);color:#fff}
+.toolbar button.alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+footer{display:flex;justify-content:space-between;padding:12px 32px;border-top:2px solid var(--pale);font-family:'Montserrat',Verdana,sans-serif;font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--blue);text-transform:uppercase}
+.src{font-size:12px;color:var(--body);margin-top:20px}
+@media (max-width:700px){.cards,.roles,.grid2,.grid3,.lang,.gloss,.info{grid-template-columns:1fr}header{flex-direction:column}}
+@media print{body{background:#fff}.page{box-shadow:none;margin:0;max-width:none}.toolbar{display:none}h2{break-after:avoid}.card,.role,table,.box{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}textarea{min-height:70px}}
+
+/* lesson content */
+.lessonband{background:var(--navy);color:#fff;padding:18px 24px;margin:40px -32px 0;border-bottom:5px solid var(--gold)}
+.lessonband .kicker{color:var(--gold)}
+.lessonband h2{color:#fff;border:none;margin:4px 0 0;padding:0;font-size:24px;text-transform:none}
+.lessonband p{margin:4px 0 0;color:#C9D4E6}
+.learn{border:2px solid var(--navy);margin:22px 0 8px}
+.learn>.lh{background:var(--navy);color:#fff;font-family:'Montserrat',Verdana,sans-serif;font-weight:800;font-size:15px;padding:8px 16px;letter-spacing:.04em;display:flex;justify-content:space-between;gap:10px}
+.learn>.lh span{color:var(--gold);font-size:12px;letter-spacing:.1em;text-transform:uppercase;align-self:center}
+.learn>.lb{padding:14px 18px}
+.learn p{margin:6px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0}
+.stat{background:var(--mist);border-top:5px solid var(--gold);padding:12px 14px;font-size:14px}
+.stat b.big{display:block;font-family:'Montserrat',Verdana,sans-serif;font-size:30px;font-weight:800;color:var(--navy);line-height:1.1;margin-bottom:4px}
+.stat i{display:block;color:var(--body);font-size:12px;margin-top:6px}
+.loop{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:10px 0}
+.loop div{background:var(--navy);color:#fff;padding:8px 12px;font-size:13px;text-align:center;flex:1;min-width:110px}
+.loop div b{display:block;color:var(--gold);font-family:'Montserrat',Verdana,sans-serif}
+.loop span{color:var(--gold);font-weight:800}
+.pill{font-family:'Montserrat',Verdana,sans-serif;font-weight:800;font-size:11px;padding:2px 8px;display:inline-block}
+.p-real{background:var(--navy);color:#fff}.p-test{background:var(--gold);color:var(--navy)}.p-hype{border:2px solid var(--navy);color:var(--navy)}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:4px;margin:10px 0}
+.pyr div{padding:8px 12px;text-align:center;font-size:13px}
+.pyr b{font-family:'Montserrat',Verdana,sans-serif;display:block;font-size:13px}
+.pr1{width:45%;background:var(--navy);color:#fff}.pr1 b{color:var(--gold)}
+.pr2{width:62%;background:var(--blue);color:#fff}
+.pr3{width:80%;background:var(--pale)}
+.pr4{width:100%;background:var(--mist)}
+details.tn{margin:10px 0;background:#FFF8E6;border:1px dashed var(--gold-dk);padding:8px 14px;font-size:14px}
+details.tn summary{cursor:pointer;font-family:'Montserrat',Verdana,sans-serif;font-weight:700;color:var(--gold-dk);font-size:13px;letter-spacing:.06em}
+details.tn ul{margin:6px 0;padding-left:18px}
+.objs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:10px 0}
+.objs div{background:var(--mist);border-left:5px solid var(--gold);padding:10px 14px;font-size:14px}
+.objs b{color:var(--navy);font-family:'Montserrat',Verdana,sans-serif}
+.agenda{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.agenda table td{font-size:14px;padding:5px 8px}
+.agenda table td.t{font-family:'Montserrat',Verdana,sans-serif;font-weight:800;color:var(--blue);width:50px}
+@media (max-width:700px){.stats,.objs,.agenda{grid-template-columns:1fr}.lessonband{margin:30px -32px 0}}
+@media print{.learn,.stat{break-inside:avoid}details.tn{display:none}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<div class="logo"><img src="data:image/png;base64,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" alt="Approach International Student Center logo"></div>
+<div class="band">
+<div class="kicker">AI Fluency · Fall 2026 · Week 10 · Student Worksheet</div>
+<h1>Where AI Is Going</h1>
+<p>Real progress vs. hype · the future of work · how the world regulates AI</p>
+</div>
+</header>
+<div class="info">
+<label>Name<input type="text" data-k="name"></label>
+<label>Partner / Group<input type="text" data-k="group"></label>
+<label>Date<input type="text" data-k="date"></label>
+</div>
+<div class="toolbar"><button onclick="window.print()">Print / Save as PDF</button><button class="alt" onclick="clearAll()">Clear my answers</button></div>
+<main>
+
+<h2>Today’s objectives and plan</h2>
+<p class="instr">By the end of today, you will be able to:</p>
+<div class="objs">
+<div><b>1 · Separate real from hype.</b> Explain what is actually coming in AI (agentic AI, multimodal models, AI in physical systems) and what is still hype.</div>
+<div><b>2 · Read the job market.</b> Discuss which skills AI may make obsolete, which it amplifies, and what new roles it creates.</div>
+<div><b>3 · Compare regulation.</b> Compare the EU, U.S. and Chinese approaches and what they mean for international professionals.</div>
+<div><b>4 · Stay current, ethically.</b> Apply Diligence to new ethical challenges, build a routine to stay current and give peer feedback.</div>
+</div>
+<p><b>Language goal:</b> make careful, evidence-based predictions in English.</p>
+<div class="agenda">
+<table><tr><th colspan="2">Lesson 1 · 100 min</th></tr>
+<tr><td class="t">15′</td><td>Warm-up: Hype or Real? (Part 1)</td></tr>
+<tr><td class="t">10′</td><td>Language for careful predictions</td></tr>
+<tr><td class="t">20′</td><td>AI agents: what is actually coming</td></tr>
+<tr><td class="t">10′</td><td>Multimodal and physical AI</td></tr>
+<tr><td class="t">15′</td><td>The Hype Meter (Part 2)</td></tr>
+<tr><td class="t">10′</td><td>AI and the professions</td></tr>
+<tr><td class="t">20′</td><td>Skill sort + My job in 2030 (Part 3)</td></tr></table>
+<table><tr><th colspan="2">Break 10 min · Lesson 2 · 100 min</th></tr>
+<tr><td class="t">15′</td><td>Three ways to govern AI</td></tr>
+<tr><td class="t">10′</td><td>The EU AI Act in practice</td></tr>
+<tr><td class="t">20′</td><td>Compliance jigsaw (Part 4)</td></tr>
+<tr><td class="t">20′</td><td>AI Regulation Summit (Part 5)</td></tr>
+<tr><td class="t">15′</td><td>Diligence at the frontier (Part 6)</td></tr>
+<tr><td class="t">15′</td><td>Staying current + AI Watch Plan (Part 7)</td></tr>
+<tr><td class="t">5′</td><td>Exit ticket (Part 8)</td></tr></table>
+</div>
+<p class="small" style="margin-top:8px">Next week (Week 11): Final Project.</p>
+
+<div class="lessonband"><div class="kicker">Lesson 1 · 100 minutes</div><h2>The near future of AI, and what it means for jobs</h2><p>What is actually coming in the next two to three years, and what is just a good story?</p></div>
+<h2>Useful language</h2>
+<p class="instr">Use these phrases all session. Match how sure you sound to how strong your evidence is.</p>
+<div class="lang">
+<div class="l1"><b class="h">Almost certain</b>will almost certainly… · is bound to…</div>
+<div class="l2"><b class="h">Likely</b>is likely to… · will probably…</div>
+<div class="l3"><b class="h">Possible</b>could / might… · there is a chance that…</div>
+<div class="l4"><b class="h">Unlikely</b>is unlikely to… · probably won’t…</div>
+</div>
+<div class="grid2">
+<div class="box"><p><b>Add evidence:</b> According to [source], … · Recent data suggests that … · There is little evidence that …</p></div>
+<div class="box"><p><b>Challenge a claim:</b> That sounds like hype because … · What is the source for that? · It depends on …</p></div>
+</div>
+<h3>Key words</h3>
+<div class="gloss">
+<p><b>AI agent</b>: AI that takes a goal, plans steps and uses tools to act (search, email, pay).</p>
+<p><b>Agent washing</b>: calling an ordinary chatbot an “agent” to sell it.</p>
+<p><b>Multimodal</b>: working with text, images, audio and video together.</p>
+<p><b>Physical AI</b>: AI in machines that move, e.g. humanoid robots.</p>
+<p><b>Hype</b>: excitement that is bigger than the evidence.</p>
+<p><b>Compliance</b>: following the laws and rules that apply to you.</p>
+<p><b>High-risk AI</b>: (EU) AI used in areas like hiring, education or credit.</p>
+<p><b>Preemption</b>: when a national law overrides state or local laws.</p>
+<p><b>Labelling</b>: marking content clearly as AI-generated.</p>
+<p><b>Teleoperated</b>: controlled from a distance by a human.</p>
+</div>
+
+<h2><span class="num">PART 1</span>Warm-up: Hype or Real?<span class="mode">PAIRS · 15 MIN</span></h2>
+<p class="instr">With a partner, label each statement. Then write your reason in one short sentence.</p>
+<table>
+<tr><th></th><th>Statement</th><th style="width:150px">Label</th><th style="width:240px">Why?</th></tr>
+<tr><td class="n">1</td><td>Since December 2026, any organization in the world can use Google’s Gemini AI agent at work.</td><td><select data-k="p1-1"><option></option><option>Real now</option><option>Not yet</option><option>Hype</option></select></td><td><input type="text" data-k="p1-1w"></td></tr>
+<tr><td class="n">2</td><td>Humanoid robots already do the housework in millions of homes.</td><td><select data-k="p1-2"><option></option><option>Real now</option><option>Not yet</option><option>Hype</option></select></td><td><input type="text" data-k="p1-2w"></td></tr>
+<tr><td class="n">3</td><td>In China, AI-generated content online must be labelled as AI-generated.</td><td><select data-k="p1-3"><option></option><option>Real now</option><option>Not yet</option><option>Hype</option></select></td><td><input type="text" data-k="p1-3w"></td></tr>
+<tr><td class="n">4</td><td>In the EU, the strict “high-risk” AI Act rules for hiring tools have applied since August 2026.</td><td><select data-k="p1-4"><option></option><option>Real now</option><option>Not yet</option><option>Hype</option></select></td><td><input type="text" data-k="p1-4w"></td></tr>
+<tr><td class="n">5</td><td>Most companies’ AI agent projects will succeed and reach full production.</td><td><select data-k="p1-5"><option></option><option>Real now</option><option>Not yet</option><option>Hype</option></select></td><td><input type="text" data-k="p1-5w"></td></tr>
+<tr><td class="n">6</td><td>AI-exposed entry-level jobs now ask for more “senior” skills like judgment and leadership.</td><td><select data-k="p1-6"><option></option><option>Real now</option><option>Not yet</option><option>Hype</option></select></td><td><input type="text" data-k="p1-6w"></td></tr>
+</table>
+<details class="tn"><summary>TEACHER NOTES · ANSWER KEY (click to open)</summary><ul>
+<li><b>1 Real now.</b> Google announced on 10 Dec 2026 that the Gemini agent is available to organizations of every size worldwide.</li>
+<li><b>2 Hype.</b> Figure tested robots in only 30 homes (Sept 2026). Humanoids work mainly in factories and warehouses.</li>
+<li><b>3 Real now.</b> China’s labelling rules took effect 1 Sept 2025; enforcement increased in 2026.</li>
+<li><b>4 Not yet.</b> The Digital Omnibus on AI (in force 27 July 2026) moved stand-alone high-risk rules to 2 Dec 2027.</li>
+<li><b>5 Hype.</b> Gartner predicts over 40% of agentic AI projects will be cancelled by the end of 2027.</li>
+<li><b>6 Real now.</b> PwC 2026: AI-exposed entry-level jobs are 7x more likely to require traditionally senior skills.</li></ul></details>
+<h3>Language practice</h3>
+<p class="instr">Write ONE prediction about AI in your industry in 2028. Use one certainty phrase and one evidence phrase.</p>
+<textarea data-k="p1-pred"></textarea>
+
+<div class="learn"><div class="lh">Trend 1 · AI agents: from answering to doing<span>Read together · 20 min</span></div><div class="lb">
+<p>An <b>AI agent</b> takes a goal and uses tools, step by step, to finish the job. A chatbot only writes text; an agent <b>acts</b> in other systems (it reads, writes, buys, sends).</p>
+<div class="loop"><div><b>Goal</b>“Book my team’s trip”</div><span>→</span><div><b>Plan</b>Break it into steps</div><span>→</span><div><b>Use tools</b>Search, email, pay</div><span>→</span><div><b>Check</b>Did it work?</div><span>→</span><div><b>Repeat</b>Until done</div></div>
+<p><b>This month (December 2026):</b></p>
+<ul>
+<li><b>Google</b> (10 Dec): the Gemini agent is now available to organizations of every size, worldwide.</li>
+<li><b>Walmart:</b> shoppers can let AI agents buy products on their behalf.</li>
+<li><b>Salesforce:</b> AI agents get their own identities and controlled memory at work.</li></ul>
+<h3>Reality check: two things can be true at once</h3>
+<div class="stats">
+<div class="stat"><b class="big">40%+</b>of agentic AI projects are predicted to be <b>cancelled by the end of 2027</b>: rising costs, unclear value, weak risk controls.<i>Gartner forecast</i></div>
+<div class="stat"><b class="big">~130</b>of the thousands of “agentic AI” vendors are really agentic. The rest is <b>“agent washing”</b>: old chatbots with a new label.<i>Gartner estimate</i></div>
+<div class="stat"><b class="big">15%</b>of everyday work decisions <b>could be made by AI agents by 2028</b>, up from almost none in 2024.<i>Gartner prediction</i></div></div>
+<p><b>Discuss:</b> Which step in the agent loop is most dangerous if it goes wrong? Is agentic AI real progress or hype? Use a certainty phrase in your answer.</p>
+<details class="tn"><summary>TEACHER NOTES (click to open)</summary><ul><li>“Use tools” is the riskiest step: the agent acts in the real world. Link to Delegation: where must a human approve?</li><li>Teach “agent washing” (like greenwashing). Push for hedged answers: “Agents are likely to…, but there is little evidence that…”.</li></ul></details></div></div>
+<div class="learn"><div class="lh">Trends 2 and 3 · Multimodal and physical AI<span>Read together · 10 min</span></div><div class="lb">
+<p><b>Multimodal AI:</b> one model that reads, sees, listens and speaks, using text, images, audio and video together. Example: in Google’s AI Mode, people now ask questions three times longer than in classic search.</p>
+<p><b>Physical AI: humanoid robots in 2026</b></p>
+<table><tr><th>Where</th><th>Status</th><th>Evidence</th></tr>
+<tr><td><b>Factories and warehouses</b></td><td><span class="pill p-real">REAL</span></td><td>A Figure robot worked 1,250 hours over 11 months on a BMW production line.</td></tr>
+<tr><td><b>Homes</b></td><td><span class="pill p-test">TESTING</span></td><td>Figure tested robots in 30 homes (Sept 2026): tidying, folding towels, making beds.</td></tr>
+<tr><td><b>“A robot butler in every home”</b></td><td><span class="pill p-hype">HYPE</span></td><td>Homes are messy (clutter, pets, children); robots still need human help. In early 2026 Elon Musk said Tesla’s robots were not yet doing useful work.</td></tr></table>
+<p><b>Discuss:</b> Would you let a robot into your home? What would you need to trust it?</p></div></div>
+<h2><span class="num">PART 2</span>The Hype Meter<span class="mode">PAIRS · 15 MIN</span></h2>
+<p class="instr">For each headline, ask the four questions: Who says it? What is the evidence? What is the timeline? What is missing? Then rate it from 1 (solid evidence) to 5 (pure hype).</p>
+<p class="small">Practice headlines. B is based on a real 2026 report; A, C and D are invented for this activity.</p>
+
+<div class="headline"><span>A</span>Startup CEO: “Our AI agent will replace your whole finance team by next year”</div>
+<div class="grid3"><textarea data-k="p2-a-q" placeholder="Answers to the 4 questions…"></textarea><select data-k="p2-a-r"><option value="">Rating</option><option>1 · Solid evidence</option><option>2 · Mostly real</option><option>3 · Partly real</option><option>4 · Mostly hype</option><option>5 · Pure hype</option></select><textarea data-k="p2-a-w" placeholder="Biggest warning sign…"></textarea></div>
+
+<div class="headline"><span>B</span>Survey of 9,000 entry-level workers in 48 countries: 68% say AI made them more productive, but 45% now spend more time working</div>
+<div class="grid3"><textarea data-k="p2-b-q" placeholder="Answers to the 4 questions…"></textarea><select data-k="p2-b-r"><option value="">Rating</option><option>1 · Solid evidence</option><option>2 · Mostly real</option><option>3 · Partly real</option><option>4 · Mostly hype</option><option>5 · Pure hype</option></select><textarea data-k="p2-b-w" placeholder="Biggest warning sign…"></textarea></div>
+
+<div class="headline"><span>C</span>Viral video: new robot folds laundry in 30 seconds. “Every home will have one by 2028”</div>
+<div class="grid3"><textarea data-k="p2-c-q" placeholder="Answers to the 4 questions…"></textarea><select data-k="p2-c-r"><option value="">Rating</option><option>1 · Solid evidence</option><option>2 · Mostly real</option><option>3 · Partly real</option><option>4 · Mostly hype</option><option>5 · Pure hype</option></select><textarea data-k="p2-c-w" placeholder="Biggest warning sign…"></textarea></div>
+
+<div class="headline"><span>D</span>Bank pauses its AI agent pilot after costs triple and the value is unclear</div>
+<div class="grid3"><textarea data-k="p2-d-q" placeholder="Answers to the 4 questions…"></textarea><select data-k="p2-d-r"><option value="">Rating</option><option>1 · Solid evidence</option><option>2 · Mostly real</option><option>3 · Partly real</option><option>4 · Mostly hype</option><option>5 · Pure hype</option></select><textarea data-k="p2-d-w" placeholder="Biggest warning sign…"></textarea></div>
+
+<h3>Rewrite one headline so it is honest and accurate</h3>
+<textarea data-k="p2-rewrite"></textarea>
+
+<details class="tn"><summary>TEACHER NOTES (click to open)</summary><ul><li>Headline B is based on the WEF/PwC 2026 report on entry-level work (9,000+ workers, 48 countries). A, C and D are invented.</li><li>Pairs 10 min, compare with another pair 3 min, share the best rewritten headline 2 min.</li></ul></details>
+<div class="learn"><div class="lh">AI and the professions: what the 2026 data says<span>Read together · 10 min</span></div><div class="lb">
+<p>AI is not simply deleting jobs. It is <b>“seniorizing”</b> them: routine tasks are automated, so even beginners are expected to judge, lead and check AI work.</p>
+<div class="stats">
+<div class="stat"><b class="big">7×</b>AI-exposed U.S. entry-level jobs are 7 times more likely to ask for <b>“senior” skills</b> like judgment and leadership than in 2019.<i>PwC AI Jobs Barometer 2026</i></div>
+<div class="stat"><b class="big">−19%</b>Employment of 22–25-year-olds in the <b>most AI-exposed jobs</b> was 19% lower than in less-exposed jobs (June 2026).<i>Stanford “Canaries in the Coal Mine” study</i></div>
+<div class="stat"><b class="big">1 in 3</b>More than one-third of entry-level jobs now <b>require AI skills</b>, nearly triple the share in fall 2025.<i>NACE Job Outlook 2026</i></div></div>
+<p>Also: 28% of entry-level workers believe half or fewer of their current skills will still be relevant in three years (WEF and PwC).</p>
+<p><b>Pairs:</b> Which number surprises you most? What does it mean for you as an international professional?</p></div></div>
+<h2><span class="num">PART 3</span>AI and the professions<span class="mode">GROUPS OF 3 · 20 MIN</span></h2>
+<h3>A. Skill sort (10 min)</h3>
+<p class="instr">As a group, decide: will AI make each skill <b>Fade</b> (less valuable), <b>Amplified</b> (more valuable), or is it a <b>New role</b>? If you disagree, write “It depends on…”.</p>
+<table>
+<tr><th>Skill or role</th><th style="width:150px">Category</th><th style="width:300px">Reason / “It depends on…”</th></tr>
+<tr><td>Routine translation</td><td><select data-k="p3-s0"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r0"></td></tr>
+<tr><td>Data entry</td><td><select data-k="p3-s1"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r1"></td></tr>
+<tr><td>Writing first drafts</td><td><select data-k="p3-s2"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r2"></td></tr>
+<tr><td>Summarizing reports</td><td><select data-k="p3-s3"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r3"></td></tr>
+<tr><td>Checking AI output for errors</td><td><select data-k="p3-s4"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r4"></td></tr>
+<tr><td>Building client trust</td><td><select data-k="p3-s5"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r5"></td></tr>
+<tr><td>Judgment in high-stakes decisions</td><td><select data-k="p3-s6"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r6"></td></tr>
+<tr><td>Designing AI workflows</td><td><select data-k="p3-s7"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r7"></td></tr>
+<tr><td>Supervising a team of AI agents</td><td><select data-k="p3-s8"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r8"></td></tr>
+<tr><td>AI compliance officer</td><td><select data-k="p3-s9"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r9"></td></tr>
+<tr><td>Cross-cultural communication</td><td><select data-k="p3-s10"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r10"></td></tr>
+<tr><td>Mentoring junior colleagues</td><td><select data-k="p3-s11"><option></option><option>Fade</option><option>Amplified</option><option>New role</option></select></td><td><input type="text" data-k="p3-r11"></td></tr>
+
+</table>
+<details class="tn"><summary>TEACHER NOTES · EXPECTED SORT (click to open)</summary><ul><li><b>Fade:</b> routine translation, data entry, writing first drafts, summarizing reports.</li><li><b>Amplified:</b> checking AI output, building client trust, judgment in high-stakes decisions, cross-cultural communication, mentoring.</li><li><b>New role:</b> designing AI workflows, supervising AI agents, AI compliance officer.</li><li>There is no single correct answer. Good debates: translation and first drafts in specialized fields; mentoring matters more because junior jobs are changing.</li></ul></details>
+<h3>B. My job in 2030 (10 min)</h3>
+<p class="instr">3 minutes alone. Then share in your group: 2 minutes each, and others ask one question.</p>
+<div class="grid3">
+<div><b>AI will probably…</b><textarea data-k="p3-ai"></textarea></div>
+<div><b>I will still…</b><textarea data-k="p3-me"></textarea></div>
+<div><b>I need to learn…</b><textarea data-k="p3-learn"></textarea></div>
+</div>
+<p><b>Our group’s pattern:</b> “Across our three industries, AI is likely to…”</p>
+<textarea data-k="p3-pattern"></textarea>
+
+<div class="lessonband"><div class="kicker">Break · 10 minutes &nbsp;|&nbsp; Lesson 2 · 100 minutes</div><h2>Who makes the rules for AI, and how do we act responsibly?</h2><p>The same AI tool can be fine in one country and restricted in another. Who makes the rules, and why are they so different?</p></div>
+<div class="learn"><div class="lh">Three ways to govern AI (December 2026)<span>Read together · 15 min</span></div><div class="lb">
+<table><tr><th></th><th>European Union</th><th>United States</th><th>China</th></tr>
+<tr><td><b>Main idea</b></td><td>Protect rights with rules based on risk</td><td>Innovation first: one light national standard</td><td>State-guided growth and content control</td></tr>
+<tr><td><b>Key rules</b></td><td>AI Act (2024). Bans and rules for big general-purpose models already apply.</td><td>No full federal AI law. A Dec 2025 executive order created a task force to challenge state AI laws.</td><td>Many targeted rules. AI-generated content must be labelled (since Sept 2025).</td></tr>
+<tr><td><b>2026 update</b></td><td>The “Digital Omnibus” delays high-risk rules to Dec 2027 / Aug 2028.</td><td>Congress is still divided on overriding state laws (Nov 2026).</td><td>A full AI law is on the 2026 agenda; stronger enforcement of labels. The “AI Plus” plan targets over 70% adoption of AI agents and smart devices by 2027.</td></tr></table>
+<p><b>Discuss:</b> Which approach is closest to your home country? Which would you prefer as a professional? Why?</p></div></div>
+<div class="learn"><div class="lh">The EU AI Act in practice: four levels of risk<span>Read together · 10 min</span></div><div class="lb">
+<div class="pyr">
+<div class="pr1"><b>Unacceptable · banned</b>Social scoring, manipulation, AI that makes fake intimate images (new ban from Dec 2026)</div>
+<div class="pr2"><b>High risk · strict rules</b>Hiring, education, credit, policing (rules now start Dec 2027)</div>
+<div class="pr3"><b>Limited risk · be transparent</b>Chatbots and deepfakes must tell people they are AI</div>
+<div class="pr4"><b>Minimal risk · no new rules</b>Spam filters, video games</div></div>
+<p><b>Compliance means:</b> know which level your tool is · keep a human in the loop · document data and testing · tell users when they talk to AI.</p>
+<p><b>Important:</b> the AI Act also applies to companies <b>outside</b> the EU if their AI is used in the EU.</p>
+<p><b>Quick check:</b> A CV-screening tool? A customer-service chatbot? A spam filter? Which level is each?</p>
+<details class="tn"><summary>TEACHER NOTES (click to open)</summary><ul><li>CV screening = high risk; chatbot = limited (must say it is AI); spam filter = minimal.</li><li>The EU amendment is Regulation (EU) 2026/1744, in force 27 July 2026. Bans and general-purpose AI rules still apply now.</li><li>Link to Week 5 (Amazon hiring bias case).</li></ul></details></div></div>
+<h2><span class="num">PART 4</span>Compliance jigsaw<span class="mode">GROUPS · 20 MIN</span></h2>
+<div class="box"><p><b>The case: TalentBridge (a fictional company).</b> A recruitment company uses one AI tool to screen CVs and a chatbot to answer candidates’ questions. It wants to hire in <b>Germany</b>, <b>California</b> and <b>Shanghai</b>. What should it do in each place?</p></div>
+<p class="instr">Step 1 (6 min): in your expert group, read ONE fact card and become the expert. Step 2 (10 min): in your home group, teach the others and complete the table. Step 3 (4 min): give the CEO one piece of advice.</p>
+<div class="cards">
+<div class="card"><h4>Fact card 1 · European Union</h4><ul>
+<li>The <b>AI Act</b> uses four risk levels. It also applies to non-EU companies whose AI is used in the EU.</li>
+<li>AI used in <b>hiring</b> is <b>high risk</b>: human oversight, good data, documentation.</li>
+<li>A 2026 update (the “Digital Omnibus”) delayed these high-risk rules to <b>2 Dec 2027</b>.</li>
+<li>Bans on some AI uses already apply. Chatbots must tell people they are AI.</li>
+<li>The <b>GDPR</b> protects candidates’ personal data.</li></ul></div>
+<div class="card"><h4>Fact card 2 · United States</h4><ul>
+<li>There is <b>no single federal AI law</b>.</li>
+<li>States make their own AI rules (for example California and Colorado).</li>
+<li>A <b>Dec 2025 executive order</b> created a federal task force to challenge state AI laws.</li>
+<li>In late 2026, Congress is still divided on overriding state laws.</li>
+<li>Existing <b>anti-discrimination laws</b> still apply to hiring, with or without AI.</li></ul></div>
+<div class="card"><h4>Fact card 3 · China</h4><ul>
+<li>Many <b>targeted rules</b>: algorithms, deepfakes, generative AI services.</li>
+<li>Since <b>Sept 2025</b>, AI-generated content must be <b>labelled</b>; enforcement grew in 2026.</li>
+<li>The <b>PIPL</b> protects personal information.</li>
+<li>A <b>comprehensive AI law</b> is on the 2026 legislative agenda.</li>
+<li>The “AI Plus” plan pushes fast AI adoption across the economy.</li></ul></div>
+</div>
+<table>
+<tr><th style="width:140px">Place</th><th>Which rules apply?</th><th>What must TalentBridge do?</th></tr>
+<tr><td><b>Germany</b></td><td><textarea data-k="p4-de-r"></textarea></td><td><textarea data-k="p4-de-d"></textarea></td></tr>
+<tr><td><b>California</b></td><td><textarea data-k="p4-ca-r"></textarea></td><td><textarea data-k="p4-ca-d"></textarea></td></tr>
+<tr><td><b>Shanghai</b></td><td><textarea data-k="p4-sh-r"></textarea></td><td><textarea data-k="p4-sh-d"></textarea></td></tr>
+</table>
+<p><b>Our one piece of advice for the CEO:</b></p>
+<textarea data-k="p4-advice"></textarea>
+
+<details class="tn"><summary>TEACHER NOTES · EXPECTED ADVICE (click to open)</summary><ul>
+<li>Number students 1-2-3 for expert groups (1 = EU, 2 = U.S., 3 = China), then regroup so each home group has a 1, 2 and 3.</li>
+<li><b>Germany:</b> CV screening is high risk; strict rules from Dec 2027, so prepare now; the chatbot must say it is AI; GDPR applies.</li>
+<li><b>California:</b> follow state AI and privacy laws; watch the federal–state conflict; anti-discrimination law still applies.</li>
+<li><b>Shanghai:</b> label AI-generated content; generative AI rules and PIPL apply; a comprehensive AI law is coming.</li>
+<li><b>Everywhere:</b> keep a human in the loop for hiring decisions (Delegation + Diligence).</li></ul></details>
+<h2><span class="num">PART 5</span>The AI Regulation Summit<span class="mode">ROLE-PLAY · GROUPS OF 5 · 20 MIN</span></h2>
+<div class="box"><p><b>The motion:</b> “Strong AI rules protect people more than they slow down innovation.”</p></div>
+<p class="instr">Your role does not have to match your real opinion. Prepare (5 min), debate (10 min), then agree on one shared rule (5 min).</p>
+<div class="roles">
+<div class="role"><h4>EU regulator</h4>Rules build trust. Citizens need protection from risky AI. But you also want European companies to compete.</div>
+<div class="role"><h4>U.S. startup founder</h4>You have 12 employees. Fifty different state laws cost money and time. You want one simple national rule.</div>
+<div class="role"><h4>Chinese tech policymaker</h4>You want fast AI adoption and economic growth, with clear labels and state control of content.</div>
+<div class="role"><h4>Workers’ union leader</h4>Members fear losing jobs to AI agents. You want retraining, transparency and a human in every hiring decision.</div>
+<div class="role"><h4>Young job seeker</h4>AI screens your CVs and entry-level jobs are changing. You want fairness and a chance to build experience.</div>
+</div>
+<div class="grid2">
+<div><b>My role:</b><input type="text" data-k="p5-role"></div>
+<div><b>Useful language:</b> From my perspective… · I take your point, but… · Could we agree that…?</div>
+</div>
+<div class="grid2" style="margin-top:10px">
+<div><b>Argument 1</b><textarea data-k="p5-a1"></textarea></div>
+<div><b>Argument 2</b><textarea data-k="p5-a2"></textarea></div>
+</div>
+<p><b>Our shared rule (all five roles accept it):</b></p>
+<textarea data-k="p5-rule"></textarea>
+
+<div class="learn"><div class="lh">Diligence at the frontier<span>Read together · 2 min</span></div><div class="lb">
+<p>When AI stops just answering and starts <b>acting for us</b>, new ethical questions appear: Who is responsible when an agent makes a mistake? Who sees the data a home robot collects? Must AI content always be labelled? Should people know when they are talking to an AI?</p>
+<p>Remember D4 <b>Diligence</b> (Week 5): privacy, ownership, disclosure and accountability.</p></div></div>
+<h2><span class="num">PART 6</span>Diligence at the frontier<span class="mode">PAIRS · 15 MIN</span></h2>
+<p class="instr">For each scenario, decide: Acceptable / Only if… / Not acceptable. Which of the 4Ds (Delegation, Description, Discernment, Diligence) is most at risk? Explain.</p>
+<div class="headline"><span>A</span>The shopping agent</div><p style="margin:4px 0 8px">Your AI agent books the wrong flight with your card: $900, no refund. Who is responsible: you, the airline, or the AI company?</p>
+<div class="grid3"><select data-k="p6-A-d"><option value="">Decision</option><option>Acceptable</option><option>Only if…</option><option>Not acceptable</option></select><select data-k="p6-A-4d"><option value="">Most at-risk D</option><option>Delegation</option><option>Description</option><option>Discernment</option><option>Diligence</option></select><textarea data-k="p6-A-w" placeholder="Because… / Only if…"></textarea></div>
+<div class="headline"><span>B</span>The home robot</div><p style="margin:4px 0 8px">A home robot records video in your home to learn, and remote human operators sometimes control it. Would you accept it? What rules would you need?</p>
+<div class="grid3"><select data-k="p6-B-d"><option value="">Decision</option><option>Acceptable</option><option>Only if…</option><option>Not acceptable</option></select><select data-k="p6-B-4d"><option value="">Most at-risk D</option><option>Delegation</option><option>Description</option><option>Discernment</option><option>Diligence</option></select><textarea data-k="p6-B-w" placeholder="Because… / Only if…"></textarea></div>
+<div class="headline"><span>C</span>The unlabelled video</div><p style="margin:4px 0 8px">A colleague posts an AI-generated video of your CEO in an advertisement, with no AI label.</p>
+<div class="grid3"><select data-k="p6-C-d"><option value="">Decision</option><option>Acceptable</option><option>Only if…</option><option>Not acceptable</option></select><select data-k="p6-C-4d"><option value="">Most at-risk D</option><option>Delegation</option><option>Description</option><option>Discernment</option><option>Diligence</option></select><textarea data-k="p6-C-w" placeholder="Because… / Only if…"></textarea></div>
+<div class="headline"><span>D</span>The AI double</div><p style="margin:4px 0 8px">Your manager wants an AI agent to join meetings and answer emails in your name.</p>
+<div class="grid3"><select data-k="p6-D-d"><option value="">Decision</option><option>Acceptable</option><option>Only if…</option><option>Not acceptable</option></select><select data-k="p6-D-4d"><option value="">Most at-risk D</option><option>Delegation</option><option>Description</option><option>Discernment</option><option>Diligence</option></select><textarea data-k="p6-D-w" placeholder="Because… / Only if…"></textarea></div>
+
+
+<details class="tn"><summary>TEACHER NOTES (click to open)</summary><ul>
+<li><b>A:</b> responsibility for agent actions is still unclear; keep approval steps for payments (Delegation + Diligence).</li>
+<li><b>B:</b> a real issue: some home robots (for example 1X’s Neo) are controlled by remote experts and collect home data for training (privacy).</li>
+<li><b>C:</b> China requires labels; the EU requires deepfakes to be disclosed; also consent and the CEO’s image rights.</li>
+<li><b>D:</b> disclosure and trust: people have a right to know they are talking to AI; responsibility stays with you.</li></ul></details>
+<div class="learn"><div class="lh">How to stay current when AI changes every 3 months<span>Read together · 5 min</span></div><div class="lb">
+<div class="grid2">
+<div><p><b>The source ladder</b></p>
+<p><span class="pill p-real">1</span> <b>Primary sources:</b> official announcements, laws, research reports</p>
+<p><span class="pill p-test">2</span> <b>Quality analysis:</b> MIT Technology Review, HBR, Reuters, your sector’s journals</p>
+<p><span class="pill p-hype">3</span> <b>Social media and newsletters:</b> fast, but check them against levels 1 and 2</p></div>
+<div><p><b>A 15-minute weekly routine</b></p>
+<p><b>5 min · Scan:</b> read headlines from two trusted sources.</p>
+<p><b>5 min · Verify:</b> check ONE claim. Who says it? Who benefits?</p>
+<p><b>5 min · Try:</b> test one new feature on a real task.</p></div></div></div></div>
+<h2><span class="num">PART 7</span>My AI Watch Plan + peer feedback<span class="mode">ALONE, THEN PAIRS · 10 MIN</span></h2>
+<p class="instr">5 minutes alone, then swap with your partner for feedback. Use the source ladder and routine above.</p>
+<table>
+<tr><th style="width:200px">My plan</th><th>Details</th></tr>
+<tr><td><b>Source 1</b> (primary)</td><td><input type="text" data-k="p7-s1"></td></tr>
+<tr><td><b>Source 2</b> (quality analysis)</td><td><input type="text" data-k="p7-s2"></td></tr>
+<tr><td><b>Source 3</b> (social / newsletter)</td><td><input type="text" data-k="p7-s3"></td></tr>
+<tr><td><b>1 habit</b>: when and where I do my 15 minutes (scan · verify · try)</td><td><input type="text" data-k="p7-habit"></td></tr>
+<tr><td><b>1 skill</b> from the “amplified” list I will practise</td><td><input type="text" data-k="p7-skill"></td></tr>
+<tr><td><b>1 person</b> I will learn from</td><td><input type="text" data-k="p7-person"></td></tr>
+</table>
+<h3>Peer feedback (written by your partner)</h3>
+<div class="grid3">
+<div><b>One strength is…</b><textarea data-k="p7-fb1"></textarea></div>
+<div><b>Have you considered…?</b><textarea data-k="p7-fb2"></textarea></div>
+<div><b>It might be more realistic if…</b><textarea data-k="p7-fb3"></textarea></div>
+</div>
+<p><b>One change I will make to my plan:</b></p>
+<input type="text" data-k="p7-change">
+
+<h2><span class="num">PART 8</span>Exit ticket: 3 · 2 · 1<span class="mode">5 MIN</span></h2>
+<div class="grid3">
+<div><b>3 things that are real</b><textarea data-k="p8-3" style="min-height:96px"></textarea></div>
+<div><b>2 things that are hype</b> (and why)<textarea data-k="p8-2" style="min-height:96px"></textarea></div>
+<div><b>1 action this week</b> to stay current<textarea data-k="p8-1" style="min-height:96px"></textarea></div>
+</div>
+
+<div class="final">NEXT WEEK · WEEK 11 · FINAL PROJECT</div>
+
+<p class="src">Information in this worksheet comes from public sources current to December 2026, including Google, Gartner, PwC Global AI Jobs Barometer 2026, WEF and PwC, NACE, the EU Official Journal (Regulation (EU) 2026/1744), the White House (December 2025 executive order) and China Briefing.</p>
+</main>
+<footer><span>Approach International Student Center</span><span>AI Fluency · Fall 2026 · Week 10</span></footer>
+</div>
+<script>
+var KEY='aif-w10-worksheet';
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return {}}}
+function save(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
+var data=load();
+document.querySelectorAll('[data-k]').forEach(function(el){
+  var k=el.getAttribute('data-k'); if(data[k]!=null) el.value=data[k];
+  el.addEventListener('input',function(){data[k]=el.value;save(data)});
+  el.addEventListener('change',function(){data[k]=el.value;save(data)});
+});
+function clearAll(){if(!confirm('Clear all your answers?'))return;data={};save(data);document.querySelectorAll('[data-k]').forEach(function(el){el.value=''})}
+</script>
+</body>
+</html>
